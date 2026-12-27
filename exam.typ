@@ -4,14 +4,14 @@
 // 采用与 Typst 0.14 兼容的 ezexam 发行版，使用系统宋体、黑体及 Times New Roman。
 #import "@preview/ezexam:0.3.1": EXAM, setup, title, exam-info, question, choices, zh-arabic
 
-#let repo = "https://github.com/NingRuo-code/sdu-big-data-security-2024-data"
+#let repo = "https://github.com/NingRuo-code/SDU-Data-Security"
 #let cohort = "24级计算机学院数据班"
 #let serif = ((name: "Times New Roman", covers: "latin-in-cjk"), "SimSun", "New Computer Modern Math")
 #let bold-cn = ("SimHei", "SimSun")
 #let circled(n) = text(font: "SimSun", numbering("①", n))
 #set document(
-  title: "山东大学 " + cohort + "《大数据安全》期末试题（回忆补全版）",
-  description: "原题按考场手稿整理。除单选第 5 题外的选项及单选第 10 题缺文根据课件补拟。",
+  title: "山东大学 " + cohort + "《大数据安全》期末试题（回忆版）",
+  description: "根据考场手稿与课程课件整理，含单选、多选、填空、简答和计算题。",
   date: none,
 )
 #show: setup.with(
@@ -46,10 +46,10 @@
 #exam-info(info: (
   班级: cohort,
   题量: "32 题",
-  版本: "回忆补全版",
+  版本: "回忆版",
   源码: link(repo + "/blob/main/exam.typ", underline[GitHub]),
 ), gap: 1.6em, top: .25em, bottom: .45em)
-#align(center, text(size: 9.5pt)[本卷据考场手稿整理。单选第 5 题保留原选项，其余选项及单选第 10 题缺文据课件补拟。])
+#align(center, text(size: 9.5pt)[本卷根据考场手稿与课程课件整理，供复习参考。])
 #v(.5em)
 
 = 单项选择题（共 10 题，每题只有一项符合题意）
